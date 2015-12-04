@@ -13,7 +13,7 @@ I love a lot of things about the ANT component. Especially when considering that
 
 ## Off-Canvas Navigation
 
-A more Foundation style approach with an off&ndash;canvas menu slides out and allows multiple levels of navigation, such as Resources or sections of the admin to be navigated. This has the advantage and disadvantage of being &#8220;out of the way&#8221;to users.
+This is an alternative pattern to the [ANT Component](#Asynchronous Navigational Header). A more Foundation style approach with an off&ndash;canvas menu slides out and allows multiple levels of navigation, such as Resources or sections of the admin to be navigated. This has the advantage and disadvantage of being &#8220;out of the way&#8221;to users.
 
 No PoCs of this component have been actualized as part of H.1. but a theme flavored with Foundation could easily make use of the [Foundation Off&ndash;canvas](http://foundation.zurb.com/sites/docs/v/5.5.3/components/offcanvas.html) component.
 
